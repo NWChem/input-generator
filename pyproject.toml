@@ -1,0 +1,18 @@
+[project]
+name = "nwinput"
+version = "0.2.0"
+description = "Generate NWChem input files for performance and scalability experiments"
+requires-python = ">=3.10"
+
+[project.scripts]
+make-nwchem-input = "nwinput.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["nwinput*"]
+
+[tool.setuptools.package-data]
+nwinput = ["data/**/*"]

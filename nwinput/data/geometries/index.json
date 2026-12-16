@@ -1,0 +1,338 @@
+{
+ "ubiquitin": {
+  "file": "bio/ubiquitin.xyz",
+  "title": "Ubiquitin (ubiquitin_dgrtl.json)",
+  "units": "angstrom",
+  "aliases": [
+   "ubi"
+  ]
+ },
+ "nsf": {
+  "file": "bio/nsf.xyz",
+  "title": "NSF",
+  "units": "angstrom"
+ },
+ "rubrene": {
+  "file": "organic/rubrene.xyz",
+  "title": "Rubrene (Ed Valeev)",
+  "units": "angstrom"
+ },
+ "w1": {
+  "file": "water/w1.xyz",
+  "title": "Water monomer (C2v)",
+  "units": "angstrom"
+ },
+ "w2": {
+  "file": "water/w2.xyz",
+  "title": "Dimer *** Cs",
+  "units": "angstrom",
+  "citation": "SSX_dimer_1996"
+ },
+ "w3": {
+  "file": "water/w3.xyz",
+  "title": "Trimer *** C1",
+  "units": "angstrom",
+  "citation": "TTMb_2002"
+ },
+ "w4": {
+  "file": "water/w4.xyz",
+  "title": "Tetramer *** S4",
+  "units": "angstrom",
+  "citation": "TTMb_2002"
+ },
+ "w5": {
+  "file": "water/w5.xyz",
+  "title": "Pentamer *** C1",
+  "units": "angstrom",
+  "citation": "TTMb_2002"
+ },
+ "w6cage": {
+  "file": "water/w6cage.xyz",
+  "title": "Hexamer_cage *** C1",
+  "units": "angstrom",
+  "citation": "TTMb_2002",
+  "aliases": [
+   "w6"
+  ]
+ },
+ "w6book": {
+  "file": "water/w6book.xyz",
+  "title": "Hexamer_book *** C1",
+  "units": "angstrom",
+  "citation": "TTMb_2002"
+ },
+ "w6prism": {
+  "file": "water/w6prism.xyz",
+  "title": "Hexamer_prism *** C1",
+  "units": "angstrom",
+  "citation": "TTMb_2002"
+ },
+ "w6cyclic": {
+  "file": "water/w6cyclic.xyz",
+  "title": "Hexamer_Cyclic *** S6",
+  "units": "angstrom",
+  "citation": "TTMb_2002"
+ },
+ "w7": {
+  "file": "water/w7.xyz",
+  "title": "Heptamer (n=7)",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w8s4": {
+  "file": "water/w8s4.xyz",
+  "title": "Octamer *** S4",
+  "units": "angstrom",
+  "citation": "SSX_octamer_2004"
+ },
+ "w8d2d": {
+  "file": "water/w8d2d.xyz",
+  "title": "Octamer *** D2d",
+  "units": "angstrom",
+  "citation": "SSX_octamer_2004",
+  "aliases": [
+   "w8"
+  ]
+ },
+ "w9": {
+  "file": "water/w9.xyz",
+  "title": "Nonamer (n=9)",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w10": {
+  "file": "water/w10.xyz",
+  "title": "Decamer (n=10)",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w11i434": {
+  "file": "water/w11i434.xyz",
+  "title": "Endecamer (n=11), 434 Isomer",
+  "units": "angstrom",
+  "citation": "SSX_11mer_2006",
+  "aliases": [
+   "w11"
+  ]
+ },
+ "w11i4412": {
+  "file": "water/w11i4412.xyz",
+  "title": "Endecamer (n=11), 4412 Isomer",
+  "units": "angstrom",
+  "citation": "SSX_11mer_2006"
+ },
+ "w11i443": {
+  "file": "water/w11i443.xyz",
+  "title": "Endecamer (n=11), 443 Isomer",
+  "units": "angstrom",
+  "citation": "SSX_11mer_2006"
+ },
+ "w11i515": {
+  "file": "water/w11i515.xyz",
+  "title": "Endecamer (n=11), 515 Isomer",
+  "units": "angstrom",
+  "citation": "SSX_11mer_2006"
+ },
+ "w11i551": {
+  "file": "water/w11i551.xyz",
+  "title": "Endecamer (n=11), 551 Isomer",
+  "units": "angstrom",
+  "citation": "SSX_11mer_2006"
+ },
+ "w12": {
+  "file": "water/w12.xyz",
+  "title": "Dodecamer (n=12)",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w13": {
+  "file": "water/w13.xyz",
+  "title": "n=13",
+  "units": "angstrom",
+  "citation": "SSX_11mer_2006"
+ },
+ "w14": {
+  "file": "water/w14.xyz",
+  "title": "n=14",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w15": {
+  "file": "water/w15.xyz",
+  "title": "n=15",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w16": {
+  "file": "water/w16.xyz",
+  "title": "n=16",
+  "units": "angstrom",
+  "citation": "SSX_7mer_20XX"
+ },
+ "w17int": {
+  "file": "water/w17int.xyz",
+  "title": "n=17 (Interior)",
+  "units": "angstrom",
+  "citation": "SSX_17mer_2005",
+  "aliases": [
+   "w17"
+  ]
+ },
+ "w17surf": {
+  "file": "water/w17surf.xyz",
+  "title": "n=17 (Surface)",
+  "units": "angstrom",
+  "citation": "SSX_17mer_2005"
+ },
+ "w18": {
+  "file": "water/w18.xyz",
+  "title": "n=18 (Surface)",
+  "units": "angstrom",
+  "citation": "SSX_17mer_2005"
+ },
+ "w19": {
+  "file": "water/w19.xyz",
+  "title": "n=19 (Interior)",
+  "units": "angstrom",
+  "citation": "SSX_17mer_2005"
+ },
+ "w20dode": {
+  "file": "water/w20dode.xyz",
+  "title": "n=20 Dodecahedron *** C1 MP2/aug-cc-pVTZ  delta E=209.28 kcal/mol",
+  "units": "angstrom",
+  "citation": "SSX_dodecamer_2004",
+  "aliases": [
+   "w20"
+  ]
+ },
+ "w20fused": {
+  "file": "water/w20fused.xyz",
+  "title": "n=20 Fused Cubes *** C2 MP2/aug-cc-pVTZ   delta E=217.88 kcal/mol",
+  "units": "angstrom",
+  "citation": "SSX_dodecamer_2004"
+ },
+ "w20face": {
+  "file": "water/w20face.xyz",
+  "title": "n=20 Face-sharing pentagonal prisms *** C1 MP2/aug-cc-pVTZ  delta E=218.45 kcal/mol",
+  "units": "angstrom",
+  "citation": "SSX_dodecamer_2004"
+ },
+ "w20edge": {
+  "file": "water/w20edge.xyz",
+  "title": "n=20 Edge-sharing pentagonal prisms *** C1 MP2/aug-cc-pVTZ   delta E=220.32 kcal/mol",
+  "units": "angstrom",
+  "citation": "SSX_dodecamer_2004"
+ },
+ "w21": {
+  "file": "water/w21.xyz",
+  "title": "n=21 (Surface)",
+  "units": "angstrom",
+  "citation": "SSX_17mer_2005"
+ },
+ "w64": {
+  "file": "water/w64.xyz",
+  "title": "n=64 (Graham Fletcher)",
+  "units": "angstrom"
+ },
+ "c20": {
+  "file": "carbon/c20.xyz",
+  "title": "C20",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c24": {
+  "file": "carbon/c24.xyz",
+  "title": "C24",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c26": {
+  "file": "carbon/c26.xyz",
+  "title": "C26",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c28": {
+  "file": "carbon/c28.xyz",
+  "title": "C28",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c30": {
+  "file": "carbon/c30.xyz",
+  "title": "C30",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c32": {
+  "file": "carbon/c32.xyz",
+  "title": "C32",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c36": {
+  "file": "carbon/c36.xyz",
+  "title": "C36",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c50": {
+  "file": "carbon/c50.xyz",
+  "title": "C50",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c60d2h": {
+  "file": "carbon/c60d2h.xyz",
+  "title": "C60 in D2h, symmetry-unique atoms only, bohr",
+  "units": "bohr",
+  "print_xyz": true,
+  "symmetry": "d2h"
+ },
+ "c60": {
+  "file": "carbon/c60.xyz",
+  "title": "C60 (Ih), http://www.ccl.net/cca/data/fullerenes/c60-zmatrices.html.shtml",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c76": {
+  "file": "carbon/c76.xyz",
+  "title": "C76",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c80": {
+  "file": "carbon/c80.xyz",
+  "title": "C80",
+  "units": "angstrom",
+  "print_xyz": true
+ },
+ "c180": {
+  "file": "carbon/c180.xyz",
+  "title": "C180",
+  "units": "angstrom",
+  "autosym": true,
+  "print_xyz": true
+ },
+ "c240": {
+  "file": "carbon/c240.xyz",
+  "title": "C240",
+  "units": "angstrom",
+  "autosym": true,
+  "print_xyz": true
+ },
+ "c320": {
+  "file": "carbon/c320.xyz",
+  "title": "C320",
+  "units": "angstrom",
+  "autosym": true,
+  "print_xyz": true
+ },
+ "c540": {
+  "file": "carbon/c540.xyz",
+  "title": "C540",
+  "units": "angstrom",
+  "autosym": true,
+  "print_xyz": true
+ }
+}

@@ -9,13 +9,40 @@ This script was created when I was working on this paper and was hardened signif
 J. R. Hammond, N. Govind, K. Kowalski, J. Autschbach and S. S. Xantheas, _J. Chem. Phys._ **131**, 214103 (2009).
 [Accurate dipole polarizabilities for water clusters N=2-12 at the coupled-cluster level of theory and benchmarking of various density functionals](http://dx.doi.org/10.1063/1.3263604)
 
-Please note that this script is not particularly Pythonic, because the author's approach to Python is pragmatic, which is a polite way of saying "lazy".
+# Layout
+
+```
+make_nwchem_input.py   thin entry point (python3 -m nwinput works too)
+nwinput/
+  geometry.py          Atom/Geometry dataclasses, XYZ I/O, registry, water_chain()
+  data/geometries/     one .xyz file per structure + index.json (units, symmetry, aliases, citation)
+  basis.py             Basis.parse() classifies the basis once; renders ao/RI blocks
+  methods.py           Method.parse() -> family (dft/scf/mp2/rccsd/tce); input sections per family
+  config.py            MachineConfig: frozen dataclass of machine settings
+  job.py               Job = geometry + method + basis + task + config -> .render()
+  cli.py               argparse front end
+tests/                 python3 -m unittest discover -s tests
+```
+
+## Adding a geometry
+
+Drop `name.xyz` (standard XYZ: count, title, atoms) under `nwinput/data/geometries/<group>/` and add an
+entry to `index.json`:
+
+```json
+"w22opt": {"file": "water/w22opt.xyz", "title": "...", "units": "angstrom",
+           "aliases": ["w22o"], "citation": "SSX_17mer_2005"}
+```
+
+Optional keys: `symmetry` (when only symmetry-unique atoms are listed), `autosym`, `print_xyz`.
+`./make_nwchem_input.py --list` shows everything available.
 
 # Usage
 
-If you run the script without arguments, it prints a helpful message, but don't start generating input files yet.
+`./make_nwchem_input.py --help` prints the full description and `--list` shows the geometries.
+Extra options: `-o DIR`, `--stdout`, `--no-symmetry`, `--citations`, `--config FILE.json`, `--set KEY=VALUE`.
 ```
-Usage: ./make_nwinput.py <cluster> <method> <basis> <task>
+Usage: ./make_nwchem_input.py <cluster> <method> <basis> <task>
 
 <cluster> can be: w1 w2 w3 w4 w5 w6cage w6book w6prism w6cyclic w7 w8s4 w8d2d w9
                   w10 w11i434 w11i4412 w11i443 w11i515 w11i551 w12 w13 w14 w15 w16
@@ -46,41 +73,15 @@ Usage: ./make_nwinput.py <cluster> <method> <basis> <task>
 
 ## Tuning for your machine
 
-At the top of the script are some parameters that you may need to change for each machine.  Alternatively, you can leave them and edit the generated input files.  The latter allows for more fine-tuning, and is essential if you want to run different versions of the same input, because you'll need to use different subdirectories if the `prefix` is the same.
+Machine settings live in `MachineConfig` (`nwinput/config.py`).  Override them without editing code:
 
-```python
-################################################
-#                                              #
-# MACHINE-DEPENDENT CONFIGURATION INFORMATION  #
-#                                              #
-################################################
-
-# this is probably reasonable on a system with 4 GB per MPI process
-# (assuming running 1 MPI per core, which is not always optimal)
-stack_mem=1500
-heap_mem=100
-global_mem=1500
-
-# Do not store semidirect CCSD integrals on disk.
-# This is appropriate if your CPU is much faster than your filesystem.
-nodisk = False
-
-# Use OpenMP support in semidirect CCSD(T).
-# You must compile your binary with USE_OPENMP for this to be effective.
-openmp = True
-
-# these are the paths where you job will write files
-# this is the directory where the RTDB and MOVECS files will be written.
-# in many cases, it is reasonable to have this path be in your home directory.
-# the filesystem on which this directory is located must be shared (e.g. NFS, GPFS, Lustre)
-permanent_dir = '.'
-# the scratch disk is treated like local disk.
-# on almost all machines, it should be the local scratch disk on the node.
-# exceptions to this rule are Blue Gene and Cray systems, which either have
-# no local disk or the local disk (on Cray, /tmp) should not be used since
-# it (1) is small (2) is slow (3) will kill the node if it fills up.
-scratch_dir   = '/tmp'
+```sh
+./make_nwchem_input.py w5 b3lyp cc-pvtz energy --set stack_mem=1500 --set global_mem=1500 --set scratch_dir=/local/scratch
+./make_nwchem_input.py w5 b3lyp cc-pvtz energy --config mymachine.json   # {"stack_mem": 1500, "openmp": true}
 ```
+
+Keys: `stack_mem heap_mem global_mem nodisk openmp openacc gpubench permanent_dir scratch_dir nosymmetry simint`.
+Each job needs its own `permanent_dir`/prefix if you run several versions of the same input.
 
 ## Small Examples
 
