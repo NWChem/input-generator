@@ -54,6 +54,8 @@ class Geometry:
     # False for synthetic geometries whose internal coordinates AUTOZ cannot build.
     autoz: bool = True
     citation: str | None = None
+    # Point group of the structure, for information only (NWChem detects it itself).
+    point_group: str | None = None
 
     def __post_init__(self):
         if self.units not in _UNITS:
@@ -193,6 +195,8 @@ def get_geometry(name: str) -> Geometry:
             autosym=entry.get("autosym", False),
             print_xyz=entry.get("print_xyz", False),
             citation=entry.get("citation"),
+            point_group=entry.get("point_group"),
+            autoz=entry.get("autoz", True),
         )
     m = re.fullmatch(r"w(\d+)", key)
     if m and int(m.group(1)) >= 1:

@@ -68,6 +68,37 @@ class GeometryTests(unittest.TestCase):
         self.assertIn("units angstrom", get_geometry("c240").to_nwchem())  # was misspelled
 
 
+class FullereneTests(unittest.TestCase):
+    SIZES = [20, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 50, 52, 54, 56, 58, 60,
+             70, 72, 76, 78, 80, 84]
+
+    def test_cage_topology(self):
+        import math
+        for n in self.SIZES:
+            g = get_geometry(f"c{n}hs")
+            self.assertEqual((len(g), g.formula, bool(g.point_group)), (n, f"C{n}", True), n)
+            degree = [0] * n
+            bonds = 0
+            for i, a in enumerate(g.atoms):
+                for j in range(i + 1, n):
+                    if math.dist(a.xyz, g.atoms[j].xyz) < 1.75:
+                        bonds += 1
+                        degree[i] += 1
+                        degree[j] += 1
+            self.assertEqual(bonds, 3 * n // 2, n)  # trivalent cage
+            self.assertEqual(set(degree), {3}, n)
+
+    def test_autoz_disabled(self):
+        # AUTOZ fails ("#indep variables incorrect") on these cages.
+        for n in self.SIZES:
+            self.assertIn("noautoz", get_geometry(f"c{n}hs").to_nwchem(), n)
+
+    def test_aliases_do_not_shadow_existing_geometries(self):
+        self.assertEqual(get_geometry("c34").name, "c34hs")
+        self.assertEqual(get_geometry("c60").name, "c60")  # older C60 untouched
+        self.assertEqual(get_geometry("c84").name, "c84hs")
+
+
 class BasisTests(unittest.TestCase):
     def test_families(self):
         self.assertEqual(Basis.parse("6-311ppGss").library, "6-311++G**")
