@@ -334,5 +334,258 @@
   "units": "angstrom",
   "autosym": true,
   "print_xyz": true
+ },
+ "c20hs": {
+  "file": "fullerene/c20hs.xyz",
+  "title": "C20 (Ih): most symmetric of 1 classical isomers, |Aut|=120; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Ih",
+  "autoz": false
+ },
+ "c24hs": {
+  "file": "fullerene/c24hs.xyz",
+  "title": "C24 (D6d): most symmetric of 1 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D6d",
+  "autoz": false
+ },
+ "c26hs": {
+  "file": "fullerene/c26hs.xyz",
+  "title": "C26 (D3h): most symmetric of 1 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3h",
+  "autoz": false
+ },
+ "c28hs": {
+  "file": "fullerene/c28hs.xyz",
+  "title": "C28 (Td): most symmetric of 2 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Td",
+  "autoz": false
+ },
+ "c30hs": {
+  "file": "fullerene/c30hs.xyz",
+  "title": "C30 (D5h): most symmetric of 3 classical isomers, |Aut|=20; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D5h",
+  "autoz": false
+ },
+ "c32hs": {
+  "file": "fullerene/c32hs.xyz",
+  "title": "C32 (D3d): most symmetric of 6 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3d",
+  "autoz": false
+ },
+ "c34hs": {
+  "file": "fullerene/c34hs.xyz",
+  "title": "C34 (C3v): most symmetric of 6 classical isomers, |Aut|=6; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "C3v",
+  "aliases": [
+   "c34"
+  ],
+  "autoz": false
+ },
+ "c36hs": {
+  "file": "fullerene/c36hs.xyz",
+  "title": "C36 (D6h): most symmetric of 15 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D6h",
+  "autoz": false
+ },
+ "c38hs": {
+  "file": "fullerene/c38hs.xyz",
+  "title": "C38 (D3h): most symmetric of 17 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3h",
+  "aliases": [
+   "c38"
+  ],
+  "autoz": false
+ },
+ "c40hs": {
+  "file": "fullerene/c40hs.xyz",
+  "title": "C40 (Td): most symmetric of 40 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Td",
+  "aliases": [
+   "c40"
+  ],
+  "autoz": false
+ },
+ "c42hs": {
+  "file": "fullerene/c42hs.xyz",
+  "title": "C42 (D3): most symmetric of 45 classical isomers, |Aut|=6; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3",
+  "aliases": [
+   "c42"
+  ],
+  "autoz": false
+ },
+ "c44hs": {
+  "file": "fullerene/c44hs.xyz",
+  "title": "C44 (D3d): most symmetric of 89 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3d",
+  "aliases": [
+   "c44"
+  ],
+  "autoz": false
+ },
+ "c46hs": {
+  "file": "fullerene/c46hs.xyz",
+  "title": "C46 (C2v): most symmetric of 116 classical isomers, |Aut|=4; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "C2v",
+  "aliases": [
+   "c46"
+  ],
+  "autoz": false
+ },
+ "c48hs": {
+  "file": "fullerene/c48hs.xyz",
+  "title": "C48 (D6d): most symmetric of 199 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D6d",
+  "aliases": [
+   "c48"
+  ],
+  "autoz": false
+ },
+ "c50hs": {
+  "file": "fullerene/c50hs.xyz",
+  "title": "C50 (D5h): most symmetric of 271 classical isomers, |Aut|=20; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D5h",
+  "autoz": false
+ },
+ "c52hs": {
+  "file": "fullerene/c52hs.xyz",
+  "title": "C52 (T): most symmetric of 437 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "T",
+  "aliases": [
+   "c52"
+  ],
+  "autoz": false
+ },
+ "c54hs": {
+  "file": "fullerene/c54hs.xyz",
+  "title": "C54 (D3h): most symmetric of 580 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3h",
+  "aliases": [
+   "c54"
+  ],
+  "autoz": false
+ },
+ "c56hs": {
+  "file": "fullerene/c56hs.xyz",
+  "title": "C56 (Td): most symmetric of 924 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Td",
+  "aliases": [
+   "c56"
+  ],
+  "autoz": false
+ },
+ "c58hs": {
+  "file": "fullerene/c58hs.xyz",
+  "title": "C58 (C3v): most symmetric of 1205 classical isomers, |Aut|=6; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "C3v",
+  "aliases": [
+   "c58"
+  ],
+  "autoz": false
+ },
+ "c60hs": {
+  "file": "fullerene/c60hs.xyz",
+  "title": "C60 (Ih): most symmetric of 1812 classical isomers, |Aut|=120; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Ih",
+  "autoz": false
+ },
+ "c70hs": {
+  "file": "fullerene/c70hs.xyz",
+  "title": "C70 (D5h): most symmetric of 8149 classical isomers, |Aut|=20; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D5h",
+  "aliases": [
+   "c70"
+  ],
+  "autoz": false
+ },
+ "c72hs": {
+  "file": "fullerene/c72hs.xyz",
+  "title": "C72 (D6d): most symmetric of 11190 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D6d",
+  "aliases": [
+   "c72"
+  ],
+  "autoz": false
+ },
+ "c76hs": {
+  "file": "fullerene/c76hs.xyz",
+  "title": "C76 (Td): most symmetric of 19150 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Td",
+  "autoz": false
+ },
+ "c78hs": {
+  "file": "fullerene/c78hs.xyz",
+  "title": "C78 (D3h): most symmetric of 24109 classical isomers, |Aut|=12; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D3h",
+  "aliases": [
+   "c78"
+  ],
+  "autoz": false
+ },
+ "c80hs": {
+  "file": "fullerene/c80hs.xyz",
+  "title": "C80 (Ih): most symmetric of 31924 classical isomers, |Aut|=120; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "Ih",
+  "autoz": false
+ },
+ "c84hs": {
+  "file": "fullerene/c84hs.xyz",
+  "title": "C84 (D6h): most symmetric of 51592 classical isomers, |Aut|=24; force-field geometry, exactly symmetrised",
+  "units": "angstrom",
+  "print_xyz": true,
+  "point_group": "D6h",
+  "aliases": [
+   "c84"
+  ],
+  "autoz": false
  }
 }
